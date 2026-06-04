@@ -8,7 +8,7 @@
 ## ⚡ Quick Stats & Focus
 
 * 💼 **Current Role:** Backend Developer @ Manappuram Comptech and Consultants Ltd.
-* 🛠️ **Core Focus:** ASP.NET Core, RESTful API Design, and SQL Optimization.
+* 🛠️ **Core Focus:** ASP.NET Core, RESTful API, and SQL Optimization.
 * 🤖 **Innovation:** Actively building AI-assisted tools using OpenAI APIs.
 * 🎯 **Ambition:** Evolving into a world-class System Architect.
 
